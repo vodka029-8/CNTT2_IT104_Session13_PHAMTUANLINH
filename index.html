@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Thành Thịnh - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&family=Lexend:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#gioi-thieu">Thành Thịnh</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#ky-nang">Kỹ năng</a></li>
+          <li><a href="#du-an">Dự án</a></li>
+          <li><a href="#hanh-trinh">Hành trình</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="gioi-thieu">
+      <div class="container hero-inner">
+        <img class="hero-image" src="images/anh-dai-dien.png" alt="Ảnh minh họa đại diện của Nguyễn Thành Thịnh" width="480" height="480">
+        <div class="hero-text">
+          <p class="hero-kicker">Xin chào, mình là</p>
+          <h1>Nguyễn Thành Thịnh</h1>
+          <p class="hero-role">Sinh viên Công nghệ Thông tin (CNTT2) tại PTIT</p>
+          <p class="hero-intro">Mình đang học lập trình web giao diện và C++. Mình thích biến bản vẽ Figma thành trang web gọn gàng, chạy tốt trên cả điện thoại lẫn máy tính và kiểm tra kỹ bằng W3C Validator.</p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#du-an">Xem dự án</a>
+            <a class="button-secondary" href="#lien-he">Liên hệ với mình</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="ky-nang">
+      <div class="container">
+        <h2 class="section-title">Kỹ năng</h2>
+        <p class="section-intro">Những kiến thức và công cụ mình đã thực hành trong học kỳ đầu tại PTIT.</p>
+        <ul class="skill-list">
+          <li class="skill-item">
+            <h3 class="skill-name">HTML ngữ nghĩa</h3>
+            <p class="skill-note">Dựng trang đúng cấu trúc, bảng dữ liệu và biểu mẫu có xác thực.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">CSS thuần</h3>
+            <p class="skill-note">Định dạng màu, chữ, mô hình hộp và đơn vị rem.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Flexbox</h3>
+            <p class="skill-note">Xếp hàng, chia cột và căn chỉnh bố cục linh hoạt.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Thiết kế đáp ứng</h3>
+            <p class="skill-note">Ưu tiên điện thoại trước với hai điểm ngắt 768 px và 1024 px.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Đọc bản vẽ Figma</h3>
+            <p class="skill-note">Lấy đúng số đo màu, phông, khoảng cách và vùng chạm.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Lập trình C++</h3>
+            <p class="skill-note">Thực hành struct, mảng, sắp xếp và quá tải toán tử.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects" id="du-an">
+      <div class="container">
+        <h2 class="section-title">Dự án nổi bật</h2>
+        <p class="section-intro">Bốn bài thực hành và dự án nhỏ mình tự dựng bằng HTML và CSS thuần.</p>
+        <div class="project-list">
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-tiem-banh.png" alt="Ảnh chụp giao diện trang cửa hàng Ô Mưa Phùn" width="480" height="300">
+            <h3 class="project-name">Ô Mưa Phùn</h3>
+            <p class="project-desc">Trang cửa hàng đồ đi mưa cho sinh viên với thanh tìm kiếm GET và chân trang nhiều cột.</p>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>Flexbox</li>
+            </ul>
+            <a class="project-link" href="https://github.com/thinhris12303-ux" target="_blank" rel="noopener">Xem dự án</a>
+          </article>
+
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-cau-lac-bo-sach.png" alt="Ảnh chụp giao diện trang MiniShop đáp ứng đa thiết bị" width="480" height="300">
+            <h3 class="project-name">MiniShop Responsive</h3>
+            <p class="project-desc">Trang danh sách sản phẩm tối ưu cho 390 px, 768 px và 1280 px, sửa các lỗi tràn khung.</p>
+            <ul class="project-tags">
+              <li>CSS</li>
+              <li>Responsive</li>
+            </ul>
+            <a class="project-link" href="https://github.com/thinhris12303-ux" target="_blank" rel="noopener">Xem dự án</a>
+          </article>
+
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-quan-che.png" alt="Ảnh chụp giao diện trang dịch vụ Góc Máy Sạch" width="480" height="300">
+            <h3 class="project-name">Góc Máy Sạch</h3>
+            <p class="project-desc">Trang giới thiệu dịch vụ vệ sinh laptop ký túc xá kèm bảng giá có ô gộp cột.</p>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>Bảng</li>
+            </ul>
+            <a class="project-link" href="https://github.com/thinhris12303-ux" target="_blank" rel="noopener">Xem dự án</a>
+          </article>
+
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-lich-hoc.png" alt="Ảnh chụp giao diện thời khóa biểu lớp CNTT" width="480" height="300">
+            <h3 class="project-name">Thời khóa biểu CNTT</h3>
+            <p class="project-desc">Bảng lịch học cả tuần sử dụng thead, tbody, rowspan và colspan đúng chuẩn HTML5.</p>
+            <ul class="project-tags">
+              <li>HTML5</li>
+              <li>Table</li>
+            </ul>
+            <a class="project-link" href="https://github.com/thinhris12303-ux" target="_blank" rel="noopener">Xem dự án</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey" id="hanh-trinh">
+      <div class="container">
+        <h2 class="section-title">Hành trình học</h2>
+        <p class="section-intro">Những cột mốc chính của mình trong môn IT-104 và kỳ học đầu.</p>
+        <ol class="journey-list">
+          <li class="journey-item">
+            <p class="journey-time">Học kỳ 1 - Khởi đầu</p>
+            <h3 class="journey-name">HTML5 và Thiết kế Figma</h3>
+            <p class="journey-note">Làm quen thẻ ngữ nghĩa, biểu mẫu, Auto Layout và cách đọc bản bàn giao thiết kế.</p>
+          </li>
+          <li class="journey-item">
+            <p class="journey-time">Học kỳ 1 - Thực hành</p>
+            <h3 class="journey-name">CSS thuần và Responsive</h3>
+            <p class="journey-note">Dựng bố cục bằng Flexbox, ưu tiên điện thoại trước, kiểm bằng script và W3C Validator.</p>
+          </li>
+          <li class="journey-item">
+            <p class="journey-time">Mục tiêu tiếp theo</p>
+            <h3 class="journey-name">Đồ án nhóm và C++</h3>
+            <p class="journey-note">Tham gia nhóm làm đồ án web thực tế và hoàn thiện nền tảng lập trình hướng đối tượng.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact" id="lien-he">
+      <div class="container">
+        <h2 class="section-title">Liên hệ</h2>
+        <p class="section-intro">Mình đang tìm nhóm làm đồ án và cơ hội học hỏi thực tế. Hãy để lại lời nhắn bên dưới.</p>
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p>Bạn có thể liên hệ trực tiếp với mình qua thư điện tử hoặc xem mã nguồn các bài tập trên GitHub.</p>
+            <ul class="contact-list">
+              <li>Thư điện tử: <a href="mailto:thanhthinh@example.com">thanhthinh@example.com</a></li>
+              <li>GitHub: <a href="https://github.com/thinhris12303-ux" target="_blank" rel="noopener">github.com/thinhris12303-ux</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" action="/lien-he" method="post">
+            <p class="form-hint">Các ô có ghi "bắt buộc" phải điền trước khi gửi.</p>
+            <div class="form-field">
+              <label for="ho-ten">Họ tên (bắt buộc)</label>
+              <input type="text" id="ho-ten" name="ho_ten" required minlength="2" maxlength="60">
+            </div>
+            <div class="form-field">
+              <label for="email">Thư điện tử (bắt buộc)</label>
+              <input type="email" id="email" name="email" placeholder="ten@example.com" required maxlength="100">
+            </div>
+            <div class="form-field">
+              <label for="so-dien-thoai">Số điện thoại</label>
+              <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" placeholder="0912345678">
+            </div>
+            <div class="form-field">
+              <label for="loi-nhan">Lời nhắn (bắt buộc)</label>
+              <textarea id="loi-nhan" name="loi_nhan" required minlength="10" maxlength="500"></textarea>
+            </div>
+            <button class="button-primary" type="submit">Gửi lời nhắn</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">Bản quyền 2026 Nguyễn Thành Thịnh. Hình minh họa từ bộ khởi đầu môn IT-104.</p>
+      <a class="footer-link" href="#gioi-thieu">Lên đầu trang</a>
+    </div>
+  </footer>
+</body>
+</html>
